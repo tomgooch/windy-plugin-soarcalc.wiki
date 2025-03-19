@@ -23,13 +23,17 @@ The installation process is as follows (note that this differs for desktop vs mo
 
 1. Open [Windy.com](https://www.windy.com) within a browser on a laptop/PC
 
-2. Open the menu
+2. Open the main menu
 
 3. Select “Install Windy Plugin”
 
-4. SoarCalc should appear in the list of available plug-ins.  If so simply select it, otherwise please follow [Load plugin directly from URL](#load-plugin-directly-from-url).
+4. Select "SoarCalc" from the list of available plug-ins.
 
-5. SoarCalc is now installed and can be opened either from the main menu or more normally from the context menu (right mouse on the map)
+5. Press "Install plugin"
+
+6. SoarCalc will now be available from the main menu and from the right mouse / context menu on the map.
+
+7. If you navigate to windy.com/plugin/soarcalc the plugin will be immediately available so you may wish to make a shortcut to that.
 
 ### Mobile
 
@@ -39,27 +43,19 @@ Note:  Windy plugins including SoarCalc are not compatible with the Windy mobile
 
 2. Navigate to "windy.com/plugins"  (do not go to windy.com as that will redirect you to the App which you do not want)
 
-3. SoarCalc should appear in the list of available plug-ins.  If so simply select it, otherwise please follow [Load plugin directly from URL](#load-plugin-directly-from-url).
+3. Select "SoarCalc" from the list of available plug-ins.
 
-4. The plug-in is now installed.  However, it is not yet available in this browser tab so close this tab.
+4. Press "Install plugin"
 
-5. Navigate to "windy.com/plugin/soarcalc" in a new window/tab and SoarCalc will appear at the bottom of the screen.
+5. The plug-in is now installed and can be opened from this screen.
 
-6. It will always be necessary to use "windy.com/plugin/soarcalc" so you may want to create a shortcut to that.
+6. There is no main menu on the mobile and SoarCalc will not appear on the context menu.  So each time you want to use it you either need to navigate to windy.com/plugins again (this time SoarCalc will already be marked as "installed"), Select it and press "Open plugin" OR ...
 
-7. Ignore the button inviting you to "Download App".
+7. Navigate directly to "windy.com/plugin/soarcalc".
 
-### Load plugin directly from URL
+8. It will always be necessary to do this so you may want to create a shortcut to "windy.com/plugin/soarcalc".
 
-If "SoarCalc" is not found in the list of plug-ins then it is still possible to install directly from the URL...
-
-1. Select “Load plugin directly from URL”
-
-2. Paste this string after the url already present in the input box:
-
-          12216047/windy-plugin-soarcalc/1.0.6/plugin.min.js
-
-3. Press "install untrusted plugin" and SoarCalc will be available on the main menu.
+9. Ignore the button inviting you to "Download App".
 
 ## Getting Started
 
